@@ -1,0 +1,11 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# The @netlify/plugin-nextjs plugin is auto-installed
+# when Netlify detects a Next.js project
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
